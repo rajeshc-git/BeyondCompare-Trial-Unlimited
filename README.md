@@ -16,4 +16,4 @@ This project is for **learning and experimentation only**. No software is cracke
 
 ```powershell
 # Run the demo script
-.\demo-unlock.ps1
+.\Beyond Compare Unlimited Trail.ps1
